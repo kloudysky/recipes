@@ -1,0 +1,13 @@
+# Cloud's recipes
+
+> Personal recipes, adapted for the equipment in kitchen.md. Each recipe is one plain-text Cooklang file.
+
+Reading a recipe: `@name{amount%unit}` is an ingredient, `#name{}` is equipment, `~{amount%unit}` is a timer, and `>` starts a note. Each paragraph is a step.
+
+`status` is `idea` (never cooked), `tried` (cooked, still changing) or `keeper` (cooked, would make again as written).
+
+## Kitchen
+
+- [Equipment](kitchen.md): what recipes should be adapted to
+
+## Recipes
